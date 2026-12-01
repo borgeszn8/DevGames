@@ -1,0 +1,64 @@
+/*FOLHA DE ESTILOS
+CSS(cascading Style Sheets) | Folha de estilo em cascata
+
+1. CONFIGURAÇÕES GERAIS:
+o seletor universal (*) aplica estilos a todos os elementos
+
+inclui o preenchimento e as bordas no tamanho de elemento
+*/
+*{
+box-sizing: border-box;
+}
+/* Define a cor de fundo da página */
+body {
+    margin: 0;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /*define a fonte do texto*/
+    background-color: #151515; /*define a cor de fundo da página*/
+    color:#c00000; /*define a cor do texto da página*/
+}
+
+/* cabeçalho (header) */
+header {
+    background-color:#000000; /*define a cor de fundo do cabeçalho*/
+    text-align: center; /*alinha o conteúdo do cabeçalho ao centro*/
+    padding: 20px; /*define o espaçamento interno do cabeçalho*/
+}
+/*3. conteudo principal (main) */
+main {
+    max-width:1000px; /*define a largura máxima do conteúdo principal*/
+    margin: auto; /*centraliza o conteúdo principal horizontalmente*/
+    padding: 20px; /*define o espaçamento interno do conteúdo principal*/
+}
+/*4. categoria de jogos - CSS GRID*/
+/* O css Grid permite organizar elementos em linhase colunas. Nesse projeto, os produtos serão distribuídos em três colunas de tamanho iguais.*/
+
+.catalogo {
+    display: grid; /*define o elemento como um grid*/
+    grid-template-columns: repeat(3, 1fr); /*define três colunas de tamanho igual*/
+    gap: 16px; /*define o espaçamento entre os elementos do grid*/
+}
+
+/*5 CARDS DOS PRODUTOS E CARRINHO
+
+Podemos usar uma virgula para podermos utilizar as mesmas propriedades
+*/
+.produto,
+.carrinho {
+    background: #1a1a1a; /*define a cor de fundo dos cards*/
+    border-radius: 12px; /*define o arredondamento dos cantos dos cards*/
+    padding: 16px; /*define o espaçamento interno dos cards*/
+}
+/*Configuarações das imagnes dos jogos (produtos)*/
+.produto img {
+    width:100%; /*define a largura da imagem como 100% do card*/
+    max-height: 260px; /*define a altura máxima da imagem como 120px*/
+    object-fit: contain; /*define o comportamento da imagem dentro do card*/
+}
+/*6. PREÇOS E VALORES TOTAIS*/
+.preco,
+.total {
+    color: #c00000; /*define a cor do texto dos preços e valores totais*/
+    front-size: 1.3em; /*define o tamanho da fonte dos preços e valores totais*/
+    front-weight: bold; /*define o peso da fonte dos preços e valores totais*/
+
+}
