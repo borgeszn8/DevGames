@@ -58,7 +58,91 @@ Podemos usar uma virgula para podermos utilizar as mesmas propriedades
 .preco,
 .total {
     color: #c00000; /*define a cor do texto dos preços e valores totais*/
-    front-size: 1.3em; /*define o tamanho da fonte dos preços e valores totais*/
-    front-weight: bold; /*define o peso da fonte dos preços e valores totais*/
-
+    font-size: 1.3em; /*define o tamanho da fonte dos preços e valores totais*/
+    font-weight: bold; /*define o peso da fonte dos preços e valores totais*/
 }
+
+/*7. CONTROLE DE QUNATIDADE -FLEXBOX
+*/
+.quantidade {
+    display: flex; /*define o elemento como um flexbox*/
+    align-items: center; /*alinha os itens do flexbox ao centro verticalmente*/
+    justify-content: space-between; /*distribui os itens do flexbox com espaçamento entre eles*/
+    gap:12px; /*define o espaçamento entre os itens do flexbox*/
+}
+
+/*8. ESTILOS DOS BOTÕES
+*/
+button{
+    background: #c00000; /*define a cor de fundo dos botões*/
+    color:#ffffff; /*define a cor do texto dos botões*/ 
+    border: 0; /*remove a borda dos botões*/
+    border-radius: 6px; /*define o arredondamento dos cantos dos botões*/
+    padding: 12px; /*define o espaçamento interno dos botões*/
+    cursor: pointer; /*define o cursor como uma mãozinha ao passar o mouse sobre os botões*/
+    font-size: 1rem; /*define o tamanho da fonte dos botões*/
+}
+/*A pseudoclasse :hover permite aplicar estilos quando o mouse estiver sobre o elemento*/
+button:hover{
+
+    background: #ff0000; /*define a cor de fundo dos botões quando o mouse estiver sobre eles*/
+}
+/*Estolo dos botoes secundarios*/
+.secundario{
+    background: #ffffff; /*define a cor de fundo dos botões secundários*/
+}
+/*9. ACESSIBILIDADE E NAVEGAÇÃO
+A pseudoclasse :focus-visible destaca os lementos que recebem foco visivel, especialmente durante a navegação utilizando a tecla TAB.*/
+button:focus-visible,
+input:focus-visible,
+select:focus-visible{
+    outline: 3px solid #c00000; /*define a cor da borda do elemento que recebe foco visível*/
+}
+/*10. CARRINHO DE COMPRAS
+    Cria um espaço entre o catalago e carrinho*/
+    .carrinho {
+margin-top: 24px;
+}
+/*11. FORMULARIOS
+  Estabilização dos rotulos dos campos */
+  label {
+    display: block; /*define o rótulo como um bloco*/
+    margin-top: 16px; /*define a margem superior do rótulo*/
+    margin-bottom: 6px; /*define a margem inferior do rótulo*/
+  }
+
+/*input -> campo de entrada de dados
+select -> campo de seleção de opções
+*/
+input,
+select {
+    width: 100%; /*define a largura do campo como 100% do elemento pai*/
+    padding: 10px; /*define o espaçamento interno do campo*/
+    border-radius: 6px; /*define o arredondamento dos cantos do campo*/
+    border: 1px solid #ccc; /*adiciona uma borda ao campo*/
+    font-size: 1rem; /*define o tamanho da fonte do campo*/
+}
+/*12. rodape (footer)*/
+footer {
+    text-align:center; /*alinha o conteúdo do rodapé ao centro*/
+    padding: 10px; /*define o espaçamento interno do rodapé*/
+    color: #ffffff; /*define a cor do texto do rodapé*/
+}
+/*13. RESPONSIVIDADE - MEDIA QUERIES
+As media Queries permitem adapitar o loyout de acordo com o tamanho da tela do dispositivo
+computadores: 3 colunas
+tablets: 2 colunas
+celulares: 1 coluna
+Telas xom larguras de ate 700px */
+@media (max-width: 700px) {
+    .catalago {
+        grid-template-columns: repeat(2, 1fr); /*define duas colunas de tamanho igual*/
+    }
+    }
+
+    /*Telas com larguras de ate 400px */
+    @media (max-width: 400px) {
+        .catalago {
+            grid-template-columns:1fr; /*define uma coluna de tamanho igual*/
+        }
+    }
