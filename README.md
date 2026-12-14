@@ -43,3 +43,19 @@
 📁 Estrutura dos projetos
 
 <img width="242" height="187" alt="image" src="https://github.com/user-attachments/assets/94758824-d0bd-4e4f-89f8-4b83a28aeaaf" />
+
+---
+
+## 📚 Conhecimentos aplicados
+
+- Variáveis e tipos de dados
+- Operadores aritmédicos e relacionais
+- Estruturas condicionais
+- Estruturas de repetição
+- Arrays e funções
+- Manipulações DOM (básica)
+- Eventos JS
+- Estilizção com CSS
+
+  <p aling ="center">
+  <strong> DevGames | Desenvolvido por: Lorenzo Borges Ribeiro da Rosa | São Leopoldo 14/12/2026 </strong>
