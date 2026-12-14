@@ -1,7 +1,7 @@
 # 🕹️DevGames
 
 --------------------
-##Conectando tecnologias, programação e universo dos games
+## Conectando tecnologias, programação e universo dos games
 
 <img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/fdd9de32-5472-4296-9bde-433cf1e4258d" />
 
