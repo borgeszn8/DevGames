@@ -77,7 +77,7 @@
         <!-- Terminou produto 3 -->
           <!-- PRODUTO 4: Indice 3-->
         <article class="produto">
-            <img src="imagens//ets2.jpg" alt="Euro Truck Simulator 2">
+            <img src="imagens/ets2.jpg" alt="Euro Truck Simulator 2">
             <h3>Euro Truck Simulator 2</h3>
             <p class="preco">R$ 199,90</p>
             <!--  Controles para alterar a quantidade do produto -->
@@ -160,9 +160,9 @@
     <section class="carrinho">
         <h2>Carrinho de Compras</h2>
         <!-- LISTA PREENCHIDA PELO JS COM OS JOGOS -->
-        <ul id="lista">
-        <!-- Campo para digitar o cupon de desconto -->
-        <label for="cupon"> cupom promocional (DEV 10)</label>
+        <ul id="lista"></ul>
+        <!-- Campo para digitar o cupom de desconto -->
+        <label for="cupom"> Cupom promocional (DEV10)</label>
         <!--  oniput executa a função sempre que o usuario digita -->
         <input
         id="cupom"
@@ -180,11 +180,11 @@
         <option value="pix"> Pix (10% de desconto)</option>
         <option value="cartao"> Cartão de crédito (10% de desconto)</option>
         <option value="boleto"> Boleto (sem desconto)</option>
-        <option value="Cartão de Debito"> Cartão de Debito (5% de desconto)</option>
+        <option value="debito"> Cartão de Débito (5% de desconto)</option>
     </select>
         <!--Valores calculados e atualizados pelo JS -->
-        <p>subtotal: <strong id="subtotal"></strong></strong></p>
-        <p> Desconto: <strong id="total"><</strong></p>
+        <p>Subtotal: <strong id="subtotal"></strong></p>
+        <p> Desconto: <strong id="desconto"></strong></p>
         <p class="total"> Total: <strong id="total"></strong></p>
         <!-- Executa a função para finalizar a compra -->
          <button onclick="finalizarCompra()">
@@ -194,15 +194,16 @@
             <button class="secundario" onclick="limparCarrinho()">
                 Limpar Carrinho
             </button>
-        <!-- Rodapé: informações complementares do site -->
-        <footeer
-        Projeto para aplicar os conhecimento da UC2
-        </footeer>
-        <!-- Colacar a chamada do JS aqui -->
-
-
+        <!-- Mensagem exibida ao finalizar a compra (usada pelo JS) -->
+        <p id="mensagem"></p>
     </section>
 </main>
+<!-- Rodapé: informações complementares do site -->
+<footer>
+    Projeto para aplicar os conhecimentos da UC2
+</footer>
+<!-- Chamada do JS: no final do body, depois que o HTML já foi carregado -->
+<script src="script.js"></script>
 
 </body>
 </html>

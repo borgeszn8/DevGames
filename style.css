@@ -90,6 +90,10 @@ button:hover{
 /*Estolo dos botoes secundarios*/
 .secundario{
     background: #ffffff; /*define a cor de fundo dos botões secundários*/
+    color: #c00000; /*texto vermelho, senão some no fundo branco*/
+}
+.secundario:hover{
+    background: #dddddd;
 }
 /*9. ACESSIBILIDADE E NAVEGAÇÃO
 A pseudoclasse :focus-visible destaca os lementos que recebem foco visivel, especialmente durante a navegação utilizando a tecla TAB.*/
@@ -135,14 +139,14 @@ tablets: 2 colunas
 celulares: 1 coluna
 Telas xom larguras de ate 700px */
 @media (max-width: 700px) {
-    .catalago {
+    .catalogo {
         grid-template-columns: repeat(2, 1fr); /*define duas colunas de tamanho igual*/
     }
     }
 
     /*Telas com larguras de ate 400px */
     @media (max-width: 400px) {
-        .catalago {
+        .catalogo {
             grid-template-columns:1fr; /*define uma coluna de tamanho igual*/
         }
     }

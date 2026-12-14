@@ -7,22 +7,24 @@
 // Lembre-se: os índices começam em 0.
 
 const nomes = [
-    'God of War Ragnarök',
-    'Spider-Man 2',
-    'EA Sports FC 26',
-    'Gran Turismo 7',
-    'Hogwarts Legacy',
-    'The Last of Us Part I'
+    'GTA 6',
+    'Forza 6',
+    'NBA 2K27',
+    'Euro Truck Simulator 2',
+    'DayZ',
+    'Rainbow 6',
+    'Red Dead Redemption 2',
+    'War dogs'
 ];
 
-const precos = [199.90, 249.90, 299.90, 179.90, 149.90, 199.90];
+const precos = [499.90, 249.90, 299.90, 199.90, 99.90, 129.90, 399.90, 199.90];
 
 // Inicialmente, nenhum jogo foi adicionado ao carrinho.
-let quantidades = [0, 0, 0, 0, 0, 0];
+let quantidades = [0, 0, 0, 0, 0, 0, 0, 0];
 
 // Exemplo:
-// nomes[0]       → God of War Ragnarök
-// precos[0]      → 199.90
+// nomes[0]       → GTA 6
+// precos[0]      → 499.90
 // quantidades[0] → 0
 
 
@@ -118,8 +120,11 @@ function calcularDesconto(subtotal) {
         .value.trim().toUpperCase();
 
     // === compara se os valores e tipos são iguais.
-    // Se o pagamento for Pix, adiciona 5% de desconto.
-    if (pagamento === 'pix') {
+    // Pix e cartão de crédito: 10% de desconto.
+    // Cartão de débito: 5%. Boleto: sem desconto.
+    if (pagamento === 'pix' || pagamento === 'cartao') {
+        percentual = percentual + 0.10;
+    } else if (pagamento === 'debito') {
         percentual = percentual + 0.05;
     }
 
